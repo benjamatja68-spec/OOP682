@@ -64,3 +64,4 @@ class SqlTaskRepository(ITaskRepository):
     def get_by_title(self, title: str):
         # ตรวจสอบชื่อ Class ใน models_orm ของคุณ (ตัวอย่างใช้ TaskORM)
         return self.db.query(models_orm.TaskORM).filter(models_orm.TaskORM.title == title).first()
+    
